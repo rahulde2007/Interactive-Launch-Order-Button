@@ -6,11 +6,11 @@
 
 An interactive front-end animation demo that turns a simple **Order** click into a miniature launch sequence. Built with HTML, CSS, JavaScript, inline SVG artwork, and GSAP, it folds a T-shirt into a cannon and reveals an **Ordered** confirmation.
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![GSAP](https://img.shields.io/badge/GSAP-3.2.6-88CE02?style=for-the-badge&logo=greensock&logoColor=white)](https://gsap.com/)
-[![Splitting.js](https://img.shields.io/badge/Splitting.js-text_animation-6C63FF?style=for-the-badge)](https://splitting.js.org/)
+[![HTML5](https://img.shields.io/badge/HTML5-markup-orange?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-styles-blue?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Vanilla JavaScript](https://img.shields.io/badge/JavaScript-vanilla-yellow?logo=javascript&logoColor=222)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![GSAP](https://img.shields.io/badge/GSAP-animation-green?logo=greensock&logoColor=white)](https://gsap.com/)
+[![Splitting.js](https://img.shields.io/badge/Splitting.js-animation-blue?logo=greensock&logoColor=white)](https://splitting.js.org/)
 
 </div>
 
@@ -120,7 +120,7 @@ The workspace Live Server setting uses port `5501`. You can also open `index.htm
 
 **RAHUL DE**
 
-[![MIT License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 This project is distributed under the [MIT License](LICENSE).
 
